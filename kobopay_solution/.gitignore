@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Databricks
+.databricks/
+*.dbc
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Extracted docx artifacts
+*.zip
+*_unzipped/
+*_extracted/
+*.ps1
+
+# Data files (upload to volume, don't commit)
+*.csv
+*.json
+*.jsonl
