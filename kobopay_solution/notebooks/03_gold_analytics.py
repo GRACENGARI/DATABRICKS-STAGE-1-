@@ -240,8 +240,8 @@ double_charges = (
         F.col("t1.txn_id").alias("txn_id_1"),
         F.col("t2.txn_id").alias("txn_id_2"),
         F.col("t1.amount_ngn"),
-        F.col("t1.created_at_wat").alias("txn_1_time"),
-        F.col("t2.created_at_wat").alias("txn_2_time"),
+        F.col("t1.created_at_wat").alias("time_1"),
+        F.col("t2.created_at_wat").alias("time_2"),
         F.abs(
             F.unix_timestamp(F.col("t2.created_at_wat")) -
             F.unix_timestamp(F.col("t1.created_at_wat"))
