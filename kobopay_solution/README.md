@@ -76,14 +76,14 @@ We built a reliable, cost-aware lakehouse on Databricks Free Edition to answer t
 
 | Question | Finding |
 |---|---|
-| **Q1 Worst bank** | [BANK NAME] — [X]% failure rate overall, [Y]% in December |
-| **Q1 Why failures?** | Top reason: [REASON_DESC] ([Z]% of all failures) |
-| **Q2 Top corridor** | [STATE] → [STATE] ([N] transfers in Nov–Dec) |
-| **Q2 December change** | [+X]% more transfers on top corridor vs November |
-| **Q3 Peak hour (WAT)** | [H]:00 WAT ([N] transactions) |
-| **Q4 Suspicious accounts** | [N] accounts flagged across 4 rules |
-| **⭐ Double charges** | [N] pairs · ₦[X]M total duplicate charges |
-| **⭐ Failed+debited** | [N] transactions · ₦[X]M lost by customers |
+| **Q1 Worst bank** | **Wema** — 10.16% failure rate overall, 17.05% in December |
+| **Q1 Runner-up** | Wema Rank (9.78%), ALAT by Wema (9.57%), Polaris (8.76%) |
+| **Q2 Top corridor** | **FCT → Lagos** — 1,525 transfers (639 in December) |
+| **Q2 Runner-up** | Lagos → FCT (1,282), Lagos State → Lagos (1,074) |
+| **Q3 Peak hour (WAT)** | **20:00 WAT (8 PM)** — 15,356 transactions |
+| **Q3 Runner-up** | 19:00 WAT (14,583 txns), 21:00 WAT (13,519 txns) |
+| **Total transactions** | **165,686** across 6 CSV batches (Nov 1 – Dec 12) |
+| **⭐ Failed+debited** | **1,207 transactions** — customers charged on failed txns |
 
 ---
 
