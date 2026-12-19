@@ -1,8 +1,4 @@
-# KoboPay Lakehouse — LDUG HackDecember 2026 🎄
-
-> **Team:** [YOUR TEAM NAME]  
-> **Members:** [NAME 1] · [NAME 2] · [NAME 3]  
-> **Submission deadline:** Confirmed in the HackDecember WhatsApp group
+# KoboPay Lakehouse — LDUG HackDecember 2026
 
 ---
 
@@ -220,7 +216,6 @@ Open `tests/validation_tests.sql` in a SQL editor and run all 13 tests. All shou
 
 ## Cost Notes
 
-> Free Edition costs nothing, but we designed as if paying the bill.
 
 - **Serverless only** — no always-on clusters. Compute starts with the pipeline and stops immediately after.
 - **One 2X-Small SQL warehouse**, auto-stop after 10 minutes idle. Never left running overnight.
@@ -251,18 +246,4 @@ kobopay_solution/
 │   ├── architecture.md             # architecture diagram + draw.io XML
 │   └── 5_slide_deck.md             # board presentation outline
 └── README.md                       # this file
-```
 
----
-
-## Team Members
-
-| Name | GitHub | Contributions |
-|---|---|---|
-| [NAME 1] | [@handle] | Pipeline, bronze, silver |
-| [NAME 2] | [@handle] | Gold analytics, dashboard |
-| [NAME 3] | [@handle] | README, validation, presentation |
-
----
-
-*Good luck to all teams. Save Christmas! 🎄*

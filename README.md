@@ -1,8 +1,4 @@
-# KoboPay Lakehouse — LDUG HackDecember 2026 🎄
-
-> **Team:** [YOUR TEAM NAME]  
-> **Members:** [NAME 1] · [NAME 2] · [NAME 3]  
-> **Submission deadline:** Confirmed in the HackDecember WhatsApp group
+# KoboPay Lakehouse — LDUG HackDecember 2026
 
 ---
 
@@ -259,10 +255,4 @@ kobopay_solution/
 
 | Name | GitHub | Contributions |
 |---|---|---|
-| [NAME 1] | [@handle] | Pipeline, bronze, silver |
-| [NAME 2] | [@handle] | Gold analytics, dashboard |
-| [NAME 3] | [@handle] | README, validation, presentation |
-
----
-
-*Good luck to all teams. Save Christmas! 🎄*
+| GRACE NGARI | [@GRACENGARI] | Pipeline, bronze, silver, gold analytics, dashboard, README |
