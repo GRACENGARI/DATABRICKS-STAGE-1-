@@ -251,8 +251,4 @@ kobopay_solution/
 
 ---
 
-## Team Members
 
-| Name | GitHub | Contributions |
-|---|---|---|
-| GRACE NGARI | [@GRACENGARI] | Pipeline, bronze, silver, gold analytics, dashboard, README |
